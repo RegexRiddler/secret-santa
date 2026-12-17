@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Til Bente</title>
+<meta name="claude:search" content="A Christmas to/from gift tag page reading Til Bente, Fra nissen. A starry winter night with falling snow, blinking Christmas lights, a glowing decorated tree and presents. Like a digital gift tag or julekort.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--night:#0b2a22;--deep:#071c17;--red:#d7263d;--gold:#ffcf56;--snow:#fff8f0}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--deep);color:var(--snow);font-family:"Mountains of Christmas",Georgia,serif;overflow:hidden;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}
+.card{position:relative;height:100%;min-height:100svh;background:radial-gradient(ellipse at 50% 35%,#164a3a 0,var(--night) 55%,var(--deep) 100%);display:flex;flex-direction:column;align-items:center;overflow:hidden}
+.lights{display:flex;justify-content:space-around;width:100%;padding:0 6px;position:relative;height:46px;flex:none}
+.lights::before{content:"";position:absolute;left:0;right:0;top:4px;height:22px;border-bottom:2px solid #1c3b30;border-radius:0 0 50% 50%/0 0 100% 100%}
+.lights i{position:relative;top:14px;width:13px;height:20px;border-radius:50% 50% 45% 45%;animation:blink 1.6s infinite alternate}
+.lights i:nth-child(4n+1){background:var(--red);box-shadow:0 0 14px var(--red)}
+.lights i:nth-child(4n+2){background:var(--gold);box-shadow:0 0 14px var(--gold);animation-delay:.4s}
+.lights i:nth-child(4n+3){background:#3ad38b;box-shadow:0 0 14px #3ad38b;animation-delay:.8s}
+.lights i:nth-child(4n){background:#4cb5ff;box-shadow:0 0 14px #4cb5ff;animation-delay:1.2s}
+@keyframes blink{to{opacity:.35;box-shadow:none}}
+.stars{position:absolute;inset:0;pointer-events:none}
+.stars b{position:absolute;width:3px;height:3px;background:#fff;border-radius:50%;animation:tw 2.5s infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.tag{position:relative;margin-top:clamp(10px,4vh,40px);display:flex;flex-direction:column;gap:clamp(4px,1.5vh,14px);z-index:2}
+.tag .lab{font-size:clamp(26px,7vw,40px);color:var(--snow);opacity:.85;line-height:1}
+.tag .name{font-size:clamp(60px,18vw,120px);line-height:1;color:var(--gold);text-shadow:0 0 28px rgba(255,207,86,.55),0 3px 0 #8a5a00}
+.tag .from{font-size:clamp(46px,13vw,84px);line-height:1;color:#ff6b7d;text-shadow:0 0 22px rgba(215,38,61,.6),0 3px 0 #6e0f1b}
+.tree{width:min(300px,70vw);max-height:42vh;margin-top:auto;margin-bottom:40px;position:relative;z-index:2;filter:drop-shadow(0 0 30px rgba(255,207,86,.25))}
+.tree .glow{animation:blink 1.3s infinite alternate}
+.tree .g2{animation-delay:.65s}
+.tree .star{transform-origin:170px 40px;animation:spin 6s ease-in-out infinite}
+@keyframes spin{50%{transform:scale(1.15) rotate(10deg)}}
+.ground{position:absolute;left:-10%;right:-10%;bottom:-50px;height:110px;background:var(--snow);border-radius:50% 50% 0 0;z-index:1}
+</style>
+<canvas id="snow"></canvas>
+<main class="card">
+  <div class="stars" id="stars"></div>
+  <div class="lights" id="lights"></div>
+  <div class="tag">
+    <div class="lab">Til</div>
+    <div class="name">Bente</div>
+    <div class="lab">Fra</div>
+    <div class="from">nissen</div>
+  </div>
+  <svg class="tree" viewBox="0 0 340 400" role="img" aria-label="Pyntet juletre med gaver">
+    <rect x="152" y="330" width="36" height="46" fill="#6b3d1f"/>
+    <polygon points="170,50 245,150 95,150" fill="#1f8a4c"/>
+    <polygon points="170,100 275,230 65,230" fill="#1a7a43"/>
+    <polygon points="170,170 305,330 35,330" fill="#156a3a"/>
+    <path d="M110 140 Q170 165 235 132" stroke="#ffcf56" stroke-width="4" fill="none"/>
+    <path d="M85 220 Q170 250 262 210" stroke="#ffcf56" stroke-width="4" fill="none"/>
+    <path d="M60 315 Q170 345 290 305" stroke="#ffcf56" stroke-width="4" fill="none"/>
+    <g class="glow"><circle cx="150" cy="125" r="8" fill="#d7263d"/><circle cx="205" cy="200" r="9" fill="#4cb5ff"/><circle cx="110" cy="275" r="10" fill="#d7263d"/><circle cx="240" cy="290" r="10" fill="#ffcf56"/></g>
+    <g class="glow g2"><circle cx="195" cy="120" r="7" fill="#ffcf56"/><circle cx="125" cy="195" r="9" fill="#ffcf56"/><circle cx="170" cy="265" r="10" fill="#4cb5ff"/><circle cx="85" cy="310" r="8" fill="#ffcf56"/><circle cx="265" cy="250" r="8" fill="#d7263d"/></g>
+    <polygon class="star" points="170,14 179,36 203,37 184,52 191,75 170,62 149,75 156,52 137,37 161,36" fill="#ffcf56"/>
+    <rect x="70" y="345" width="54" height="42" fill="#d7263d"/><rect x="92" y="345" width="10" height="42" fill="#ffcf56"/>
+    <rect x="215" y="352" width="60" height="35" fill="#4cb5ff"/><rect x="240" y="352" width="10" height="35" fill="#fff8f0"/>
+    <rect x="130" y="365" width="40" height="24" fill="#ffcf56"/><rect x="146" y="365" width="8" height="24" fill="#d7263d"/>
+  </svg>
+  <div class="ground"></div>
+</main>
+
+<script>
+{
+document.getElementById('lights').innerHTML=Array.from({length:Math.min(16,Math.floor(innerWidth/34))},()=>'<i></i>').join('');
+document.getElementById('stars').innerHTML=Array.from({length:50},()=>`<b style="left:${Math.random()*100}%;top:${Math.random()*60}%;animation-delay:${Math.random()*3}s"></b>`).join('');
+const cv=document.getElementById('snow'),x=cv.getContext('2d');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,flakes=[];
+const size=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight};
+size();addEventListener('resize',size);
+for(let i=0;i<(reduce?40:110);i++)flakes.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*3+1,s:Math.random()+.4,d:Math.random()*6.28});
+const draw=()=>{x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';x.beginPath();
+ for(const f of flakes){x.moveTo(f.x,f.y);x.arc(f.x,f.y,f.r,0,6.28);
+  if(!reduce){f.y+=f.s;f.d+=.01;f.x+=Math.sin(f.d)*.5;if(f.y>H){f.y=-5;f.x=Math.random()*W}}}
+ x.fill();if(!reduce)requestAnimationFrame(draw)};
+draw();
+}
+</script>
+</body>
+</html>
